@@ -52,7 +52,8 @@ Chaque modèle peut contenir des caractéristiques différentes, et être visibl
 _Une désinstallation d'un matériel est un transfert de celui-ci sur lui-même. Lors de son transfert, un certain nombre d'actions sont effectuées, comme spécifié dans la définition du transfert._
 
 Interface de saisie des options :
-!glpi_plugin_uninstall_modele_desinstallation.png!
+
+![modèle de désinstallation](https://forge.glpi-project.org/attachments/download/791/glpi_plugin_uninstall_modele_desinstallation.png)
 
 * *Nom* : le nom du modèle de désinstallation
 * *Sous-entités* : indique si le modèle est visible dans l'entité de création et ses sous-entités
