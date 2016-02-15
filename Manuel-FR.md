@@ -10,7 +10,7 @@ Il a été conçu, entre autre, pour traiter les cas suivants :
 
 Une fois installé, le plugin comporte :
 * une gestion des droits accessible directement depuis Administration -> Profils (dans l'onglet Plugins -> désinstallation),
-* un menu "désinstallation des matériels" dans "Plugins",
+* un menu "désinstallation des matériels" dans "Configuration",
 * un menu "désinstallation" dans les préférences utilisateurs.
 
 # Gestion des droits
@@ -25,22 +25,13 @@ puis dans l'onglet "Désinstallation" définir les options suivantes :
 * *Aucun accès* : le plugin n'apparait pas dans le menu 'Plugin'
 * *Lecture* : seule l'utilisation de modèles préalablement créés est possible
 * *Écriture* : la création de modèles est possible.
-
-2. Autorisation du module _Remplacement d'un matériel_
-* *Non* : module non utilisable
-* *Oui* : module utilisable
-** Si 'Désinstallation d'un matériel' sur Lecture, alors seule l'utilisation de modèles préalablement créés est possible
-** Si 'Désinstallation d'un matériel' sur Écriture, alors la création de modèle est possible.
-
-Interface de saisie des droits: 
-
-![config droits](https://forge.glpi-project.org/attachments/download/790/glpi_plugin_uninstall_config_droits.png)
+* *Remplacement d'un matériel* : possiblité de faire un remplacement standard de matériel
 
 ---------------------
 
 # Fonctionnalité de désinstallation
 
-Cette fonctionnalité du plugin 'Item Uninstallation' ajoute la possibilité de modifier la valeur de certains champs et de supprimer l'inventaire d'un ordinateur de la base OCS.
+Cette fonctionnalité du plugin 'Item Uninstallation' ajoute la possibilité de modifier la valeur de certains champs et de supprimer l'inventaire d'un ordinateur de la base OCS ou le nettoyage des tables FusionInventory.
 
 ## Configuration des modèles de désinstallation
 
@@ -73,16 +64,17 @@ Interface de saisie des options :
 * *RAZ IP & Passerelle & Maque & Sous-réseau* : supprime les informations relatives au réseau (à l'exception de l'adresse MAC, qui est liée au matériel) lors de la désinstallation
 * *RAZ Budget* : supprime le budget auquel le matériel est associé
 * *Supprimer la machine d'OCS* : lors de la désinstallation d'un ordinateur dans GLPI, supprimer de la base OCS la machine correspondante
+* *Supprimer les infomations FusionInventory* : supprimer toutes les informations relatives à FusionInventory pour ce matériel
 
 _Pour pouvoir supprimer un ordinateur dans la base OCS, l'utilisateur MySQL qui accède à la base OCS doit avoir les droits en écriture sur toutes les tables relatives à l'inventaire dans la base OCS._
 
 ## Désinstallation d'un matériel
 
 Il y a 2 possibilités pour désinstaller un matériel :
-* depuis la fiche de celui-ci, dans l'onglet "Plugins -> Désinstallation"
+* depuis la fiche de celui-ci, dans l'onglet "Désinstallation"
 * depuis la liste des modifications massives
 
-_Un modèle pouvant être récursif (visible dans les sous-entités), la liste des modèles affichée dans les actions massives indique tous les modèles disponibles dans l'entité courante (soit ceuxi définis dans cette entité, soit dans une entité au dessus et visibles dans les sous-entités)._
+_Un modèle pouvant être récursif (visible dans les sous-entités), la liste des modèles affichée dans les actions massives indique tous les modèles disponibles dans l'entité courante (soit ceux définis dans cette entité, soit dans une entité au dessus et visibles dans les sous-entités)._
 
 
 ## Changement de lieu lors de la désinstallation
@@ -103,7 +95,7 @@ Cette fonctionnalité du plugin 'Item Uninstallation' ajoute la possibilité de 
 ## Formulaire du modèle de remplacement
 
 Les modèles de remplacement se gèrent de la même façon que les modèles de désinstallation : 
-Ils sont accessibles dans le menu "Plugin" > "Désinstallation d'un matériel". 
+Ils sont accessibles dans le menu "Administration > Désinstallation d'un matériel". 
 Chaque modèle peut contenir des caractéristiques différentes, et être visible dans les sous-entités ou pas. 
 
 Dans ce formulaire on retrouve 4 onglets : 
