@@ -32,8 +32,9 @@ puis dans l'onglet "Désinstallation" définir les options suivantes :
 ** Si 'Désinstallation d'un matériel' sur Lecture, alors seule l'utilisation de modèles préalablement créés est possible
 ** Si 'Désinstallation d'un matériel' sur Écriture, alors la création de modèle est possible.
 
-Interface de saisie des droits:
-https://forge.glpi-project.org/attachments/download/790/glpi_plugin_uninstall_config_droits.png
+Interface de saisie des droits: 
+
+![config droits](https://forge.glpi-project.org/attachments/download/790/glpi_plugin_uninstall_config_droits.png)
 
 ---------------------
 
@@ -112,7 +113,7 @@ Dans ce formulaire on retrouve 4 onglets :
 
 ### Onglet Principal
 
-!formulaire_remplacement_01.png!
+![récapitulatif remplacement](https://forge.glpi-project.org/attachments/download/794/recap_remplacement.png)
 
 Voici la description des champs de l'onglet principal :
  
@@ -126,7 +127,7 @@ Ce modèle sera utilisé uniquement si l'ancien matériel et le nouveau matérie
 
 ### Onglet Actions
 
-!formulaire_remplacement_actions.png!
+![Formulaire remplacement actions](https://forge.glpi-project.org/attachments/download/792/formulaire_remplacement_actions.png)
 
 Voici la description des champs de l'onglet actions.
 
@@ -158,7 +159,7 @@ _Dans cette option, on définit le comportement que le plugin uninstall doit ado
  
 ### Onglet Liaison OCS
 
-!formulaire_remplacement_ocs.png!
+![Formulaire remplacement OCS](https://forge.glpi-project.org/attachments/download/793/formulaire_remplacement_ocs.png)
 
 > *Voici la description des champs de l'onglet Liaison OCS*
 
@@ -177,7 +178,7 @@ Une fois que l'on a sélectionné les matériels à remplacer via les actions ma
 * un récapitulatif du modèle sélectionné apparaît afin de vous indiquer les actions qui seront effectuées par le plugin. 
 * la liste du (ou des) matériel(s) sélectionné(s) apparaît et on peut choisir le matériel qui de remplacement de la même façon que lorsqu'on choisit un matériel dans un Ticket d'assistance.
 
-!recap_remplacement.png!
+![récapitulatif remplacement](https://forge.glpi-project.org/attachments/download/794/recap_remplacement.png)
 
 ### Changement de lieu lors du remplacement
 
