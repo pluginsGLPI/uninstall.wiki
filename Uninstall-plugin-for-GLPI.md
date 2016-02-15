@@ -1,5 +1,3 @@
-Welcome to the uninstall wiki!
-
 ## Manuals
 
 * EN
