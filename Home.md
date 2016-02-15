@@ -1,4 +1,4 @@
 ## Manuals
 
-* [EN](EN_manual)
+* [EN](EN-manual)
 * [FR](Manuel-FR)
