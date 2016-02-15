@@ -1,16 +1,16 @@
 # The Uninstall Materials Plugin
  
-This plugin, called "uninstall", can remove inventory equipment. It was designed, among other things, to address the following cases:
+This plugin, called "uninstall", can withdraw assets. It was designed, among other things, to address the following cases:
 
-* designate inventory materials as scrap
-* removing inventory due to a temporary hardware failure
-* replace material by another in the warranty process for example.
+* withdraw assets
+* removing assets from the inventory due to a temporary hardware failure
+* replace an asset by another
 
 The plugin includes:
 
-* rights management directly accessible from Administration ? Profiles (in the Uninstall tab ? Plugins)
-* a menu "Uninstall materials" in "Plugins"
-* a menu "deinstallation" in user preferences
+* rights management directly accessible from "Administration > Profiles"
+* an "Item's uninstallation" menu in "Configuration"
+* an "Item's unnstallation" menu in user's preferences
 
 # Configuring uninstall templates
 
@@ -18,11 +18,11 @@ You can create as many uninstall templates as you want. Each template may contai
 
 Options
 
-_A desinstallation of equipment is a transfer of it to itself. During this transfer, a number of actions are performed, as specified in the definition of transfer._
+_An asset uninstallation is a transfer of an asset to itself. During this transfer, a number of actions are performed, as specified in the definition of transfer._
 
 * Name: the name of uninstall template
 * Sub-entities: indicates whether the template is visible in the creation of entity and its sub-entities
-* Type de modèle : the type of model we want to use (Uninstallation or Replacement)
+* Type de model : the type of model we want to use (Uninstallation or Replacement)
 * Comments: field to add details to the template
 * Transfer template to use: indicates the transfer template to use when uninstalling
 * New equipment status: indicates what status the material must take once removed
@@ -38,21 +38,22 @@ _A desinstallation of equipment is a transfer of it to itself. During this trans
 * Reset IP Gateway and Subnet: deletes the information about the network (except the MAC address, which is linked to the material) when uninstalling
 * Budget: the budget, which removes the material is associated
 * Delete the OCS machine: when uninstalling a computer in GLPI, remove it from the corresponding OCS machine
+* Delete FusionInventory informations : remove FusionInventory informations, related to the asset being uninstalled
 
 _To remove a computer in the OCS, the MySQL user that accesses OCS must have write privileges on all tables for the inventory in the OCS._
 
-# Removing material
+# Removing asset
 
-There are 2 ways to uninstall a material:
+There are 2 ways to uninstall an asset :
 
-* from the record itself, in the "Plugins ? Uninstall"
+* from the record itself, in the "Uninstall" tab
 * from the list of massive changes 
 
 _A model can be recursive (visible in the sub-entities), the list of templates displayed in the mass action indicates all models available in the current entity (ie those defined in this entity, or an entity above and visible in sub-entities)._
 
 ## Change of venue when uninstalling
 
-You can change the location of the equipment once it is uninstalled. This selection is either:
+You can change the location of an asset once it is uninstalled. This selection is either:
 * in the display once the uninstall template is chosen
 * in the preferences of the user when uninstalling via a massive change
 
