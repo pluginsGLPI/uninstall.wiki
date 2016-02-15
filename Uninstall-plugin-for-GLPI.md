@@ -1,6 +1,6 @@
 ## Manuals
 
-* EN
+* [EN](EN_manual)
 * FR
 
 ## Specifications
